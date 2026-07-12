@@ -297,6 +297,7 @@
         box-shadow:
           0 0 20px rgba(230, 28, 36, 0.35),
           inset 0 0 12px rgba(230, 28, 36, 0.15);
+        overflow: hidden;
       }
       .logo-mark::before {
         content: "";
@@ -314,6 +315,12 @@
         filter: blur(6px);
         opacity: 0.5;
         z-index: -1;
+      }
+      .logo-mark img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 8px;
       }
       .grad-red {
         background: linear-gradient(135deg, #e61c24, #7a0a0e);
@@ -925,52 +932,11 @@
             class="logo-mark inline-flex items-center justify-center"
             style="filter: drop-shadow(0 0 8px rgba(230, 28, 36, 0.45))"
           >
-            <!-- Tiger + Gladiator helmet SVG (nav) -->
-            <svg
-              viewBox="0 0 64 64"
-              width="44"
-              height="44"
+            <img
+              src="tigar-logo.jpg"
+              alt="TIGAR logo"
               class="h-10 w-10 md:h-11 md:w-11 transition-transform duration-500 group-hover:rotate-[8deg] group-hover:scale-110"
-              aria-label="TIGAR logo"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <defs>
-                <linearGradient id="navGold" x1="0" x2="0" y1="0" y2="1">
-                  <stop offset="0" stop-color="#f4d47a" />
-                  <stop offset="1" stop-color="#a8801f" />
-                </linearGradient>
-                <linearGradient id="navRed" x1="0" x2="0" y1="0" y2="1">
-                  <stop offset="0" stop-color="#ff2a33" />
-                  <stop offset="1" stop-color="#a80f16" />
-                </linearGradient>
-              </defs>
-              <path d="M30 2h4l4 8-6-2-6 2z" fill="url(#navGold)" />
-              <rect x="30" y="8" width="4" height="6" fill="url(#navGold)" />
-              <path
-                d="M32 10c16 0 24 12 22 26l-6 2v8c0 8-8 14-16 14s-16-6-16-14v-8l-6-2C8 22 16 10 32 10z"
-                fill="#000"
-                stroke="url(#navGold)"
-                stroke-width="1.2"
-              />
-              <path d="M16 38l6 4v10l-4-2z" fill="url(#navRed)" />
-              <path d="M48 38l-6 4v10l4-2z" fill="url(#navRed)" />
-              <path
-                d="M22 26h20l-4 8 4 8-10 4-10-4 4-8z"
-                fill="url(#navRed)"
-                stroke="url(#navGold)"
-                stroke-width=".8"
-              />
-              <path
-                d="M24 28l4 4M40 28l-4 4M32 40v4"
-                stroke="#000"
-                stroke-width="1.2"
-                fill="none"
-                stroke-linecap="round"
-              />
-              <path d="M26 30h4l-2 3z" fill="#f4d47a" />
-              <path d="M34 30h4l-2 3z" fill="#f4d47a" />
-              <path d="M30 42l1 4 1-3 1 3 1-4z" fill="#fff" />
-            </svg>
+            />
           </span>
           <div class="leading-tight">
             <div
@@ -1066,51 +1032,11 @@
             class="logo-mark inline-flex items-center justify-center scale-90"
             style="filter: drop-shadow(0 0 6px rgba(230, 28, 36, 0.45))"
           >
-            <svg
-              viewBox="0 0 64 64"
-              width="36"
-              height="36"
+            <img
+              src="tigar-logo.jpg"
+              alt="TIGAR logo"
               class="h-9 w-9"
-              aria-label="TIGAR logo"
-              xmlns="http://www.w3.org/2000/svg"
-            >
-              <defs>
-                <linearGradient id="drawerGold" x1="0" x2="0" y1="0" y2="1">
-                  <stop offset="0" stop-color="#f4d47a" />
-                  <stop offset="1" stop-color="#a8801f" />
-                </linearGradient>
-                <linearGradient id="drawerRed" x1="0" x2="0" y1="0"  y2="1">
-                  <stop offset="0" stop-color="#ff2a33" />
-                  <stop offset="1" stop-color="#a80f16" />
-                </linearGradient>
-              </defs>
-              <path d="M30 2h4l4 8-6-2-6 2z" fill="url(#drawerGold)" />
-              <rect x="30" y="8" width="4" height="6" fill="url(#drawerGold)" />
-              <path
-                d="M32 10c16 0 24 12 22 26l-6 2v8c0 8-8 14-16 14s-16-6-16-14v-8l-6-2C8 22 16 10 32 10z"
-                fill="#000"
-                stroke="url(#drawerGold)"
-                stroke-width="1.2"
-              />
-              <path d="M16 38l6 4v10l-4-2z" fill="url(#drawerRed)" />
-              <path d="M48 38l-6 4v10l4-2z" fill="url(#drawerRed)" />
-              <path
-                d="M22 26h20l-4 8 4 8-10 4-10-4 4-8z"
-                fill="url(#drawerRed)"
-                stroke="url(#drawerGold)"
-                stroke-width=".8"
-              />
-              <path
-                d="M24 28l4 4M40 28l-4 4M32 40v4"
-                stroke="#000"
-                stroke-width="1.2"
-                fill="none"
-                stroke-linecap="round"
-              />
-              <path d="M26 30h4l-2 3z" fill="#f4d47a" />
-              <path d="M34 30h4l-2 3z" fill="#f4d47a" />
-              <path d="M30 42l1 4 1-3 1 3 1-4z" fill="#fff" />
-            </svg>
+            />
           </span>
           <div class="font-display font-bold text-white">MENU</div>
         </div>
@@ -1198,56 +1124,7 @@
       >
         <div>
           <div class="flex items-center gap-4">
-            <span
-              class="logo-mark inline-flex"
-              style="filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.35))"
-            >
-              <svg
-                viewBox="0 0 64 64"
-                width="64"
-                height="64"
-                class="h-14 w-14 md:h-16 md:w-16"
-                aria-label="TIGAR logo"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <defs>
-                  <linearGradient id="ftGold" x1="0" x2="0" y1="0" y2="1">
-                    <stop offset="0" stop-color="#f4d47a" />
-                    <stop offset="1" stop-color="#a8801f" />
-                  </linearGradient>
-                  <linearGradient id="ftRed" x1="0" x2="0" y1="0" y2="1">
-                    <stop offset="0" stop-color="#ff2a33" />
-                    <stop offset="1" stop-color="#a80f16" />
-                  </linearGradient>
-                </defs>
-                <path d="M30 2h4l4 8-6-2-6 2z" fill="url(#ftGold)" />
-                <rect x="30" y="8" width="4" height="6" fill="url(#ftGold)" />
-                <path
-                  d="M32 10c16 0 24 12 22 26l-6 2v8c0 8-8 14-16 14s-16-6-16-14v-8l-6-2C8 22 16 10 32 10z"
-                  fill="#000"
-                  stroke="url(#ftGold)"
-                  stroke-width="1.2"
-                />
-                <path d="M16 38l6 4v10l-4-2z" fill="url(#ftRed)" />
-                <path d="M48 38l-6 4v10l4-2z" fill="url(#ftRed)" />
-                <path
-                  d="M22 26h20l-4 8 4 8-10 4-10-4 4-8z"
-                  fill="url(#ftRed)"
-                  stroke="url(#ftGold)"
-                  stroke-width=".8"
-                />
-                <path
-                  d="M24 28l4 4M40 28l-4 4M32 40v4"
-                  stroke="#000"
-                  stroke-width="1.2"
-                  fill="none"
-                  stroke-linecap="round"
-                />
-                <path d="M26 30h4l-2 3z" fill="#f4d47a" />
-                <path d="M34 30h4l-2 3z" fill="#f4d47a" />
-                <path d="M30 42l1 4 1-3 1 3 1-4z" fill="#fff" />
-              </svg>
-            </span>
+            <img src="tigar-logo.jpg" alt="TIGAR logo" class="h-14 w-14 md:h-16 md:w-16" />
             <div>
               <div
                 class="font-display font-black text-white text-xl tracking-widest"
@@ -1585,7 +1462,7 @@
     </p>
 
     <div class="mt-8 flex flex-wrap gap-3">
-      <a data-route="book" class="cursor-pointer btn-red cta-pulse px-6 py-3 rounded-md font-display uppercase tracking-widest text-sm text-white"><i class="fa-solid fa-calendar-check mr-2"></i>Deploy A Unit</a>
+      <a data-route="book" class="cursor-pointer btn-red cta-pulse px-6 py-3 rounded-md font-display uppercase tracking-widest text-sm text-white"><i class="fa-solid fa-calendar-check mr-2"></i>Your Appointment</a>
       <a href="tel:+16138617100" class="chip px-6 py-3 rounded-md font-display uppercase tracking-widest text-sm text-white hover:border-[color:var(--red2)]"><i class="fa-solid fa-phone mr-2 text-[color:var(--red2)]"></i>+1-613-861-7100</a>
       <a data-route="membership" class="cursor-pointer btn-gold cta-pulse gold px-6 py-3 rounded-md font-display uppercase tracking-widest text-sm"><i class="fa-solid fa-crown mr-2"></i>Total Care Membership</a>
     </div>
@@ -1595,7 +1472,7 @@
       ${[
         ["24/7", "Mobile Dispatch", "clock"],
         ["15min", "Avg Response", "stopwatch"],
-        ["4.9★", "Client Rating", "star"],
+        ["5.0★", "Client Rating", "star"],
         ["100%", "Satisfaction", "shield-halved"],
       ]
         .map(
@@ -1618,7 +1495,7 @@ ${discountBanner}
   <div class="flex items-end justify-between mb-6 flex-wrap gap-4">
     <div>
       <div class="text-xs font-mono uppercase tracking-widest text-white/40">// service_matrix</div>
-      <h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-white">Operational Capabilities</h2>
+      <h2 class="font-display text-2xl sm:text-3xl md:text-4xl text-white">Our Services</h2>
     </div>
     <div class="text-white/50 text-sm">Cornwall · SD&G · Mobile Grid</div>
   </div>
@@ -1696,7 +1573,7 @@ ${discountBanner}
     <div class="relative grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6 items-center">
       <div>
         <div class="font-mono text-[10px] uppercase tracking-widest text-[color:var(--red2)]">// emergency_protocol</div>
-        <h3 class="font-display text-2xl sm:text-3xl md:text-4xl text-white mt-2">Roadside stranded? Deploy a Gladiator.</h3>
+        <h3 class="font-display text-2xl sm:text-3xl md:text-4xl text-white mt-2">Roadside or Stranded? Call Tigar Now.</h3>
         <p class="text-white/70 mt-3">Flat tire, dead battery, lockout — one tap and a mobile unit rolls to your coordinates within Cornwall city limits. Outside city fee: $0.99/km day · $1.49/km night.</p>
       </div>
       <div class="flex flex-wrap gap-3 md:justify-end">
